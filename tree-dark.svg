@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="296" viewBox="0 0 680 296" role="img" aria-label="Animated ASCII Christmas tree">
+<defs>
+  <clipPath id="card-clip-dark"><rect x="1" y="1" width="678" height="294" rx="12"/></clipPath>
+  <radialGradient id="star-glow-dark" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<style>
+  text { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+  .tree-ch { font-size: 16px; font-weight: 600; }
+  .star { font-size: 20px; font-weight: 700; }
+  .snow-g { will-change: transform; animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }
+  @keyframes fall { from { transform: translateY(-20px); } to { transform: translateY(310px); } }
+  .tw { animation-name: twinkle; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+  @keyframes twinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+  .glow { animation: pulse 2.8s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="679" height="295" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+<g clip-path="url(#card-clip-dark)">
+  <g class="snow-g" style="animation-duration:12.56s;animation-delay:-12.51s"><text x="421" y="0" fill="#C9D1D9" opacity="0.61" font-size="13" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:7.60s;animation-delay:-0.60s"><text x="332" y="0" fill="#C9D1D9" opacity="0.54" font-size="11" text-anchor="middle">*</text></g>
+  <g class="snow-g" style="animation-duration:11.64s;animation-delay:-10.84s"><text x="479" y="0" fill="#C9D1D9" opacity="0.39" font-size="12" text-anchor="middle">·</text></g>
+  <g class="snow-g" style="animation-duration:8.28s;animation-delay:-5.82s"><text x="225" y="0" fill="#C9D1D9" opacity="0.43" font-size="12" text-anchor="middle">*</text></g>
+  <g class="snow-g" style="animation-duration:10.34s;animation-delay:-8.14s"><text x="30" y="0" fill="#C9D1D9" opacity="0.39" font-size="13" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:10.04s;animation-delay:-2.97s"><text x="522" y="0" fill="#C9D1D9" opacity="0.65" font-size="15" text-anchor="middle">·</text></g>
+  <g class="snow-g" style="animation-duration:11.12s;animation-delay:-6.36s"><text x="72" y="0" fill="#C9D1D9" opacity="0.71" font-size="11" text-anchor="middle">•</text></g>
+  <g class="snow-g" style="animation-duration:7.35s;animation-delay:-5.92s"><text x="323" y="0" fill="#C9D1D9" opacity="0.65" font-size="13" text-anchor="middle">•</text></g>
+  <g class="snow-g" style="animation-duration:7.49s;animation-delay:-0.47s"><text x="190" y="0" fill="#C9D1D9" opacity="0.68" font-size="13" text-anchor="middle">·</text></g>
+  <g class="snow-g" style="animation-duration:8.28s;animation-delay:-4.62s"><text x="58" y="0" fill="#C9D1D9" opacity="0.61" font-size="13" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:8.13s;animation-delay:-1.75s"><text x="448" y="0" fill="#C9D1D9" opacity="0.61" font-size="12" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:12.12s;animation-delay:-8.62s"><text x="594" y="0" fill="#C9D1D9" opacity="0.47" font-size="11" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:9.92s;animation-delay:-3.77s"><text x="188" y="0" fill="#C9D1D9" opacity="0.42" font-size="15" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:9.11s;animation-delay:-1.37s"><text x="121" y="0" fill="#C9D1D9" opacity="0.32" font-size="11" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:8.44s;animation-delay:-4.26s"><text x="151" y="0" fill="#C9D1D9" opacity="0.53" font-size="15" text-anchor="middle">·</text></g>
+  <g class="snow-g" style="animation-duration:6.87s;animation-delay:-2.27s"><text x="603" y="0" fill="#C9D1D9" opacity="0.42" font-size="13" text-anchor="middle">*</text></g>
+  <g class="snow-g" style="animation-duration:7.76s;animation-delay:-4.12s"><text x="633" y="0" fill="#C9D1D9" opacity="0.53" font-size="11" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:9.51s;animation-delay:-3.59s"><text x="656" y="0" fill="#C9D1D9" opacity="0.51" font-size="15" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:11.52s;animation-delay:-9.05s"><text x="408" y="0" fill="#C9D1D9" opacity="0.46" font-size="15" text-anchor="middle">·</text></g>
+  <g class="snow-g" style="animation-duration:10.85s;animation-delay:-1.92s"><text x="373" y="0" fill="#C9D1D9" opacity="0.34" font-size="13" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:7.04s;animation-delay:-5.20s"><text x="106" y="0" fill="#C9D1D9" opacity="0.60" font-size="15" text-anchor="middle">•</text></g>
+  <g class="snow-g" style="animation-duration:6.54s;animation-delay:-6.24s"><text x="472" y="0" fill="#C9D1D9" opacity="0.66" font-size="12" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:9.88s;animation-delay:-6.86s"><text x="233" y="0" fill="#C9D1D9" opacity="0.64" font-size="11" text-anchor="middle">·</text></g>
+  <g class="snow-g" style="animation-duration:11.76s;animation-delay:-9.80s"><text x="563" y="0" fill="#C9D1D9" opacity="0.68" font-size="12" text-anchor="middle">.</text></g>
+  <g class="snow-g" style="animation-duration:8.55s;animation-delay:-2.28s"><text x="629" y="0" fill="#C9D1D9" opacity="0.63" font-size="11" text-anchor="middle">·</text></g>
+  <g class="snow-g" style="animation-duration:9.37s;animation-delay:-9.23s"><text x="28" y="0" fill="#C9D1D9" opacity="0.58" font-size="11" text-anchor="middle">•</text></g>
+  <g class="snow-g" style="animation-duration:12.31s;animation-delay:-6.75s"><text x="411" y="0" fill="#C9D1D9" opacity="0.58" font-size="11" text-anchor="middle">•</text></g>
+  <g class="snow-g" style="animation-duration:9.28s;animation-delay:-6.79s"><text x="422" y="0" fill="#C9D1D9" opacity="0.62" font-size="12" text-anchor="middle">.</text></g>
+  <circle class="glow" cx="340" cy="35" r="22" fill="url(#star-glow-dark)"/>
+  <text class="star glow" x="340" y="41" fill="#FBBF24" text-anchor="middle">★</text>
+  <text class="tree-ch" x="340.0" y="60.0" fill="#56D364" text-anchor="middle">^</text>
+  <text class="tree-ch" x="329.8" y="76.5" fill="#56D364" text-anchor="middle">/</text>
+  <text class="tree-ch tw" x="340.0" y="76.5" fill="#F87171" text-anchor="middle" style="animation-duration:2.20s;animation-delay:0.00s">*</text>
+  <text class="tree-ch" x="350.2" y="76.5" fill="#3FB950" text-anchor="middle">\</text>
+  <text class="tree-ch" x="319.6" y="93.0" fill="#56D364" text-anchor="middle">/</text>
+  <text class="tree-ch tw" x="329.8" y="93.0" fill="#FBBF24" text-anchor="middle" style="animation-duration:2.58s;animation-delay:2.11s">o</text>
+  <text class="tree-ch" x="340.0" y="93.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="350.2" y="93.0" fill="#56D364" text-anchor="middle">^</text>
+  <text class="tree-ch" x="360.4" y="93.0" fill="#2EA043" text-anchor="middle">\</text>
+  <text class="tree-ch" x="309.4" y="109.5" fill="#56D364" text-anchor="middle">/</text>
+  <text class="tree-ch" x="319.6" y="109.5" fill="#2EA043" text-anchor="middle">^</text>
+  <text class="tree-ch" x="329.8" y="109.5" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="340.0" y="109.5" fill="#60A5FA" text-anchor="middle" style="animation-duration:2.96s;animation-delay:2.02s">@</text>
+  <text class="tree-ch" x="350.2" y="109.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="360.4" y="109.5" fill="#C084FC" text-anchor="middle" style="animation-duration:3.34s;animation-delay:1.93s">*</text>
+  <text class="tree-ch" x="370.6" y="109.5" fill="#56D364" text-anchor="middle">\</text>
+  <text class="tree-ch" x="299.2" y="126.0" fill="#56D364" text-anchor="middle">/</text>
+  <text class="tree-ch tw" x="309.4" y="126.0" fill="#34D399" text-anchor="middle" style="animation-duration:3.72s;animation-delay:1.84s">*</text>
+  <text class="tree-ch" x="319.6" y="126.0" fill="#3FB950" text-anchor="middle">^</text>
+  <text class="tree-ch tw" x="329.8" y="126.0" fill="#F87171" text-anchor="middle" style="animation-duration:2.20s;animation-delay:2.05s">o</text>
+  <text class="tree-ch" x="340.0" y="126.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="350.2" y="126.0" fill="#3FB950" text-anchor="middle">^</text>
+  <text class="tree-ch tw" x="360.4" y="126.0" fill="#FBBF24" text-anchor="middle" style="animation-duration:2.58s;animation-delay:2.34s">o</text>
+  <text class="tree-ch" x="370.6" y="126.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="380.8" y="126.0" fill="#3FB950" text-anchor="middle">\</text>
+  <text class="tree-ch" x="289.0" y="142.5" fill="#56D364" text-anchor="middle">/</text>
+  <text class="tree-ch" x="299.2" y="142.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="309.4" y="142.5" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="319.6" y="142.5" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="329.8" y="142.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="340.0" y="142.5" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="350.2" y="142.5" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="360.4" y="142.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="370.6" y="142.5" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="380.8" y="142.5" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="391.0" y="142.5" fill="#2EA043" text-anchor="middle">\</text>
+  <text class="tree-ch" x="299.2" y="159.0" fill="#3FB950" text-anchor="middle">/</text>
+  <text class="tree-ch" x="309.4" y="159.0" fill="#56D364" text-anchor="middle">^</text>
+  <text class="tree-ch tw" x="319.6" y="159.0" fill="#60A5FA" text-anchor="middle" style="animation-duration:2.96s;animation-delay:2.63s">@</text>
+  <text class="tree-ch" x="329.8" y="159.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="340.0" y="159.0" fill="#C084FC" text-anchor="middle" style="animation-duration:3.34s;animation-delay:2.92s">*</text>
+  <text class="tree-ch" x="350.2" y="159.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="360.4" y="159.0" fill="#34D399" text-anchor="middle" style="animation-duration:3.72s;animation-delay:3.21s">o</text>
+  <text class="tree-ch" x="370.6" y="159.0" fill="#56D364" text-anchor="middle">^</text>
+  <text class="tree-ch" x="380.8" y="159.0" fill="#2EA043" text-anchor="middle">\</text>
+  <text class="tree-ch" x="289.0" y="175.5" fill="#3FB950" text-anchor="middle">/</text>
+  <text class="tree-ch tw" x="299.2" y="175.5" fill="#F87171" text-anchor="middle" style="animation-duration:2.20s;animation-delay:1.90s">o</text>
+  <text class="tree-ch" x="309.4" y="175.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="319.6" y="175.5" fill="#3FB950" text-anchor="middle">^</text>
+  <text class="tree-ch" x="329.8" y="175.5" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="340.0" y="175.5" fill="#FBBF24" text-anchor="middle" style="animation-duration:2.58s;animation-delay:2.57s">o</text>
+  <text class="tree-ch" x="350.2" y="175.5" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="360.4" y="175.5" fill="#60A5FA" text-anchor="middle" style="animation-duration:2.96s;animation-delay:0.28s">@</text>
+  <text class="tree-ch" x="370.6" y="175.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="380.8" y="175.5" fill="#C084FC" text-anchor="middle" style="animation-duration:3.34s;animation-delay:0.57s">*</text>
+  <text class="tree-ch" x="391.0" y="175.5" fill="#56D364" text-anchor="middle">\</text>
+  <text class="tree-ch" x="278.8" y="192.0" fill="#3FB950" text-anchor="middle">/</text>
+  <text class="tree-ch tw" x="289.0" y="192.0" fill="#34D399" text-anchor="middle" style="animation-duration:3.72s;animation-delay:0.86s">*</text>
+  <text class="tree-ch" x="299.2" y="192.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="309.4" y="192.0" fill="#F87171" text-anchor="middle" style="animation-duration:2.20s;animation-delay:1.75s">@</text>
+  <text class="tree-ch" x="319.6" y="192.0" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="329.8" y="192.0" fill="#2EA043" text-anchor="middle">^</text>
+  <text class="tree-ch" x="340.0" y="192.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="350.2" y="192.0" fill="#FBBF24" text-anchor="middle" style="animation-duration:2.58s;animation-delay:0.22s">*</text>
+  <text class="tree-ch" x="360.4" y="192.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="370.6" y="192.0" fill="#60A5FA" text-anchor="middle" style="animation-duration:2.96s;animation-delay:0.89s">o</text>
+  <text class="tree-ch" x="380.8" y="192.0" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="391.0" y="192.0" fill="#2EA043" text-anchor="middle">^</text>
+  <text class="tree-ch" x="401.2" y="192.0" fill="#3FB950" text-anchor="middle">\</text>
+  <text class="tree-ch" x="268.6" y="208.5" fill="#3FB950" text-anchor="middle">/</text>
+  <text class="tree-ch" x="278.8" y="208.5" fill="#56D364" text-anchor="middle">^</text>
+  <text class="tree-ch" x="289.0" y="208.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="299.2" y="208.5" fill="#C084FC" text-anchor="middle" style="animation-duration:3.34s;animation-delay:1.56s">o</text>
+  <text class="tree-ch" x="309.4" y="208.5" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="319.6" y="208.5" fill="#34D399" text-anchor="middle" style="animation-duration:3.72s;animation-delay:2.23s">*</text>
+  <text class="tree-ch" x="329.8" y="208.5" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="340.0" y="208.5" fill="#56D364" text-anchor="middle">^</text>
+  <text class="tree-ch" x="350.2" y="208.5" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="360.4" y="208.5" fill="#F87171" text-anchor="middle" style="animation-duration:2.20s;animation-delay:1.60s">@</text>
+  <text class="tree-ch" x="370.6" y="208.5" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="380.8" y="208.5" fill="#FBBF24" text-anchor="middle" style="animation-duration:2.58s;animation-delay:0.45s">o</text>
+  <text class="tree-ch" x="391.0" y="208.5" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch tw" x="401.2" y="208.5" fill="#60A5FA" text-anchor="middle" style="animation-duration:2.96s;animation-delay:1.50s">*</text>
+  <text class="tree-ch" x="411.4" y="208.5" fill="#2EA043" text-anchor="middle">\</text>
+  <text class="tree-ch" x="258.4" y="225.0" fill="#3FB950" text-anchor="middle">/</text>
+  <text class="tree-ch" x="268.6" y="225.0" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="278.8" y="225.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="289.0" y="225.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="299.2" y="225.0" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="309.4" y="225.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="319.6" y="225.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="329.8" y="225.0" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="340.0" y="225.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="350.2" y="225.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="360.4" y="225.0" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="370.6" y="225.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="380.8" y="225.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="391.0" y="225.0" fill="#56D364" text-anchor="middle">~</text>
+  <text class="tree-ch" x="401.2" y="225.0" fill="#2EA043" text-anchor="middle">~</text>
+  <text class="tree-ch" x="411.4" y="225.0" fill="#3FB950" text-anchor="middle">~</text>
+  <text class="tree-ch" x="421.6" y="225.0" fill="#56D364" text-anchor="middle">\</text>
+  <text class="tree-ch" x="319.6" y="241.5" fill="#B45309" text-anchor="middle">|</text>
+  <text class="tree-ch" x="360.4" y="241.5" fill="#B45309" text-anchor="middle">|</text>
+  <text class="tree-ch" x="319.6" y="258.0" fill="#B45309" text-anchor="middle">|</text>
+  <text class="tree-ch" x="329.8" y="258.0" fill="#B45309" text-anchor="middle">_</text>
+  <text class="tree-ch" x="340.0" y="258.0" fill="#B45309" text-anchor="middle">_</text>
+  <text class="tree-ch" x="350.2" y="258.0" fill="#B45309" text-anchor="middle">_</text>
+  <text class="tree-ch" x="360.4" y="258.0" fill="#B45309" text-anchor="middle">|</text>
+  <line x1="96" y1="262.5" x2="584" y2="262.5" stroke="#8B949E" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="130" y="276.5" fill="#6E7681" opacity="0.55" font-size="13" text-anchor="middle">~</text>
+  <text x="172" y="276.5" fill="#6E7681" opacity="0.6" font-size="13" text-anchor="middle">.</text>
+  <text x="218" y="276.5" fill="#6E7681" opacity="0.45" font-size="13" text-anchor="middle">*</text>
+  <text x="255" y="276.5" fill="#6E7681" opacity="0.6" font-size="13" text-anchor="middle">~</text>
+  <text x="294" y="276.5" fill="#6E7681" opacity="0.55" font-size="13" text-anchor="middle">.</text>
+  <text x="386" y="276.5" fill="#6E7681" opacity="0.55" font-size="13" text-anchor="middle">.</text>
+  <text x="425" y="276.5" fill="#6E7681" opacity="0.6" font-size="13" text-anchor="middle">~</text>
+  <text x="464" y="276.5" fill="#6E7681" opacity="0.45" font-size="13" text-anchor="middle">*</text>
+  <text x="508" y="276.5" fill="#6E7681" opacity="0.6" font-size="13" text-anchor="middle">.</text>
+  <text x="550" y="276.5" fill="#6E7681" opacity="0.55" font-size="13" text-anchor="middle">~</text>
+</g>
+</svg>
